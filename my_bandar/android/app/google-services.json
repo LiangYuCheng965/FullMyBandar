@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "605622320756",
+    "project_id": "planning-with-ai-f61ff",
+    "storage_bucket": "planning-with-ai-f61ff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:605622320756:android:c3f0483eac4aa662f49b21",
+        "android_client_info": {
+          "package_name": "com.mybandar.my_bandar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5lWdZFfpqa6NWBQHNAKeU76Ha2h4r0DA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
