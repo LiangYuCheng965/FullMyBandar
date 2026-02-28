@@ -1,0 +1,6 @@
+﻿Analyzing lib...
+
+   info - pages\dashboard_page.dart:511:29 - Use interpolation to compose strings and values. Try using string interpolation to build the composite string. - prefer_interpolation_to_compose_strings
+   info - widgets\complaint_form.dart:7:8 - The imported package 'web' isn't a dependency of the importing package. Try adding a dependency for 'web' in the 'pubspec.yaml' file. - depend_on_referenced_packages
+
+2 issues found.
